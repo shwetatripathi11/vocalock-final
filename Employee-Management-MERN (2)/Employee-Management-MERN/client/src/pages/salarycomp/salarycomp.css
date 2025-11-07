@@ -1,0 +1,125 @@
+
+.salary-dashboard {
+  font-family: 'Segoe UI',Arial, sans-serif;
+  padding: 30px 18px 36px 18px;
+}
+.salary-dashboard h2 {
+  text-align: center;
+  color: #1565c0;
+  margin-bottom: 22px;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.salary-table {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 1px 10px #e3f2fd66;
+  padding: 16px 14px;
+  margin-bottom: 28px;
+}
+.salary-table h3 {
+  font-size: 1.06rem;
+  color: #0654b5;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+  text-align: left;
+}
+
+.current-salary,
+.salary-table,
+.total-salary,
+.salary-chart {
+  margin-bottom: 20px;
+}
+
+.current-salary {
+  background-color: #f9f9f9;
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 16px #dbeafe44;
+  padding: 30px 30px 18px 30px;
+  max-width: 480px;
+  margin: 0 auto 32px auto;
+  border-radius: 8px;
+}
+.current-salary h3 {
+  font-size: 1.16rem;
+  color: #0d47a1;
+  font-weight: 700;
+  margin-top: 0;
+}
+.salary-table table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.salary-table th,
+.salary-table td {
+  border: 1px solid #f1f5fb;
+  padding: 14px 9px;
+  text-align: center;
+}
+
+.salary-table th {
+  background-color: #2196f3;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+.salary-table tr:nth-child(even) td { background: #f8fbff; }
+.salary-table tr:hover td { background: #e3f2fd; }
+.salary-table td button{
+  background-color: #4a90e2;
+  color: white;
+  padding: 7px 24px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+
+.total-salary {
+  font-size: 1.2em;
+  font-weight: bold;
+  text-align: right;
+}
+
+
+
+
+.salary-table td button{
+  background-color: #4a90e2;
+  color: white;
+  /* width: 100%; */
+  padding: 5px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+
+}
+.salary-table td button:hover{
+  background-color: #1565c0;
+}
+salary-chart {
+  margin-top: 28px;
+  background: #fff;
+  border-radius: 16px;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 1px 12px #e3f2fd55;
+  padding: 18px 13px;
+}
+.negative { color: #e53935; font-weight: 600; }

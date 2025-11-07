@@ -1,0 +1,31 @@
+/* in AdminDashboard.css or ManageSalaries.css */
+table {
+    border-collapse: collapse;
+    margin: 0;
+  }
+  
+  th, td {
+    border-bottom: 1px solid #e8e8e8;
+    padding: 12px 8px;
+    text-align: left;
+  }
+  
+  tr:nth-child(even) {
+    background: #f4f8fb;
+  }
+  
+  th {
+    background: #f5f6fa;
+    font-weight: bold;
+  }
+  
+  button {
+    background: #1976d2;
+    color: #fff;
+    border-radius: 4px;
+    border: none;
+    padding: 6px 12px;
+    margin: 1px 0;
+    cursor: pointer;
+  }
+  

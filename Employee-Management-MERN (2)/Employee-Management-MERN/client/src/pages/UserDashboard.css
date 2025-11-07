@@ -1,0 +1,358 @@
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.09);
+    padding: 24px 28px;
+  }
+  .dashboard-heading {
+    background: linear-gradient(90deg,#e3f0fd 0,#fdfaf6 100%);
+  border-radius: 16px;
+  padding: 16px;
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    margin-bottom: 32px;
+    color: black;
+    text-shadow: 0 3px 20px rgba(21,101,192,0.10);
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  }
+  
+  
+  .profile-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+  
+  .profile-picture img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #f5f5fa;
+    border: 4px solid #ececec;
+  }
+  
+  .profile-details {
+    flex: 1;
+  }
+  
+  .user-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  /* Edit icon */
+.edit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #007bff;
+    color: white;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .edit-icon:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+  }
+  * Adjust icon inside */
+.edit-icon svg {
+  width: 16px;
+  height: 16px;
+}
+  .tabs-section {
+    margin-top: 18px;
+  }
+  
+  .tabs {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+  
+  .tab {
+    border: none;
+    background: #f3f5fa;
+    color: #333;
+    padding: 12px 28px;
+    font-size: 1.06rem;
+    border-radius: 9px 9px 0 0;
+    cursor: pointer;
+    transition: background 0.24s;
+  }
+  
+  .tab.active {
+    background: #006aff;
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  .tab-content {
+    background: #f5f8fa;
+    padding: 34px 28px;
+    border-radius: 0 15px 15px 15px;
+    min-height: 230px;
+  }
+  
+  
+  /* Status-specific colors */
+  
+  
+  
+  
+  .settings-section .btn {
+    padding: 12px 22px;
+    background: #006aff;
+    color: #fff;
+    border: none;
+    margin: 0 13px 0 0;
+    border-radius: 9px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .settings-section .logout {
+    background: #ff4542;
+  }
+  
+  .settings-section .btn:hover {
+    opacity: 0.85;
+  }
+  /* Edit Mode toggle button */
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    background: #2196f3;
+    border: none;
+    transition: background 0.2s;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 0 6px 7px 0;
+  }
+  
+  button:hover {
+    
+    background: #1565c0;
+    transform: translateY(-2px);
+  }
+  
+  
+  .react-calendar {
+    width: 100%;
+    border: none;
+    padding: 12px;
+    font-size: 1.18rem;
+    
+  }
+  .react-calendar__tile {
+    height: 38px;
+    font-weight: 500;
+  }
+  .react-calendar__tile:enabled:hover {
+    background: red;
+  }
+  .react-calendar__navigation {
+    background: none;
+    font-size: 1.20rem;
+    font-weight: 600;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+  .react-calendar__navigation button {
+    background: none;
+    border: none;
+    color: black;
+    font-size: 1.20rem;
+    margin: 0 1px;
+  }
+  
+  
+  /* Already existing classes */
+  .legend {
+    margin-top: 14px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+  }
+  .legend span {
+    font-weight: bold;
+    padding: 6px 18px;
+    border-radius: 16px;
+  }
+  
+/* ✅ New classes for UX improvement */
+.cal-present { background: #22c55e !important; color: #fff; }
+.cal-absent  { background: #ef4444 !important; color: #fff; }
+.cal-late    { background: #fde047 !important; }
+.cal-leave   { background: #2563eb !important; color: #fff; }
+
+.cal-future {
+  
+  background-color: #e0e0e0 !important;
+  color: black !important;
+  cursor: not-allowed;
+}
+
+.cal-past {
+  background-color:  grey !important;
+  color: black!important;
+  cursor: pointer;
+}
+
+.cal-editable {
+  border: 1px solid #000;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: yellowgreen; /* light yellow for editable past dates */
+}
+.attendance-summary-row {
+  display: flex;
+  gap: 16px;
+  margin: 20px 0 12px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.summary {
+  padding: 16px 24px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.summary.present { background: #4caf50; color: white !important; }
+.summary.absent { background: #f44336; color: white !important; }
+.summary.late { background: #ffeb3b; color: white !important; }
+.summary.leave { background: #2196f3; color: white !important; }
+
+.mark-btn-present { background: #4caf50; color: #fff; }
+.mark-btn-absent { background: #f44336; color: #fff; }
+.mark-btn-late { background: #ffeb3b; color: #fff; }
+.mark-btn-leave { background: #2196f3; color: white !important; }
+
+
+.leave-request-box {
+  background: #f9fbfc;
+  border: 1px solid #e3eaf0;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 3px 12px rgba(90,140,180, 0.07);
+  max-width: 400px;
+  margin: 35px auto 20px auto;
+  transition: box-shadow 0.2s;
+}
+.leave-request-box:hover {
+  box-shadow: 0 6px 24px rgba(90,140,180, 0.13);
+}
+
+.leave-request-box h4 {
+  text-align: left;
+  font-size: 1.3rem;
+  color: #1a3053;
+  margin-bottom: 18px;
+}
+
+.leave-request-box input[type="date"],
+.leave-request-box textarea {
+  background: #ecf3f7;
+  border: 1px solid #cfd8df;
+  border-radius: 7px;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  font-size: 1rem;
+  width: 100%;
+  outline: none;
+  transition: border 0.18s;
+}
+
+.leave-request-box input[type="date"]:focus,
+.leave-request-box textarea:focus {
+  border-color: #2288ff;
+  background: #e6f0fa;
+}
+
+.leave-request-box .btn {
+  background: #2288ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  padding: 9px 16px;
+  margin-top: 7px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  transition: background 0.15s;
+}
+
+.leave-request-box .btn:hover {
+  background: #1a6edb;
+}
+
+.leave-history-box {
+  background: #f9fbfc;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 480px;
+  margin: 20px auto;
+  box-shadow: 0 2px 8px rgba(90,140,180, 0.06);
+}
+
+.leave-history-box h4 {
+  color: #1a3053;
+  margin-bottom: 12px;
+}
+
+.leave-history-box table {
+  width: 100%;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(100,130,170,0.06);
+  border-collapse: separate;
+  overflow: hidden;
+}
+
+.leave-history-box th,
+.leave-history-box td {
+  padding: 10px 13px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.leave-history-box th {
+  background: #eef6fa;
+  color: #4677bb;
+}
+
+.leave-history-box td {
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.leave-history-box tr:last-child td {
+  border-bottom: none;
+}
+
+.leave-history-box td {
+  font-size: 1rem;
+}
+
+.leave-history-box td[style] {
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}

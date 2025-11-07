@@ -1,0 +1,107 @@
+[33mcommit 2b460248832e12b0543020f27689a08b679aafbe[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mintegrate-cdac-admin[m[33m)[m
+Author: Developer <developer@example.com>
+Date:   Sat Oct 11 14:01:17 2025 +0530
+
+    Complete dashboard transformation: Generalized admin dashboard with real-time analytics, delete functionality, and unified management features
+
+[33mcommit ea6bdc006c2ae4a43dee8fa1554e34138e8af52c[m
+Author: Developer <developer@example.com>
+Date:   Sat Oct 11 13:07:22 2025 +0530
+
+    fix: integrate CDAC admin with employees collection
+
+[33mcommit 815cbe3f59bc603fb3032fe7dc0ee72036efbb15[m
+Author: Developer <developer@example.com>
+Date:   Sat Oct 11 12:55:20 2025 +0530
+
+    fix: correct import paths and remove unused imports in admin components
+
+[33mcommit f43ac8fc7f5db91b35692a36e0b9db32be1d0e1d[m
+Author: Developer <developer@example.com>
+Date:   Sat Oct 11 12:39:42 2025 +0530
+
+    feat(admin): integrate CDAC admin routes and client pages
+
+[33mcommit 054f5bd982894d0e66f25905c4048e0a7bf686ce[m
+Author: Developer <developer@example.com>
+Date:   Sat Oct 11 12:27:48 2025 +0530
+
+    wip: snapshot before CDAC admin integration
+
+[33mcommit 00dcb1ea65b4ba3b540bfc5bda5a6bb9f2b8657b[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Tue Jan 21 17:18:18 2025 +0500
+
+    It is Functional now
+
+[33mcommit b7410745bf849cb2d448e30eeab4ccc8fb47df0c[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Mon Jan 20 20:11:10 2025 +0500
+
+    I accidentally deleted Read me, so i put it pack
+
+[33mcommit 6d971ce280fb0ce82968c79f56249ead561d8f14[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Mon Jan 20 19:49:32 2025 +0500
+
+    Admin Dasboard Comming to an end
+
+[33mcommit 4a2da7067d25ec106eca92b91dacfa44170e7b33[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 23:39:33 2025 +0500
+
+    Fixing backend routes underway
+
+[33mcommit d2eaca785cede8fe4f26f275060c19ae0944d691[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 22:55:51 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit b064aeb2b10dcdc63abffa569bd2d92e457d7cc2[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 16:06:23 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit 99dbcb5fcd7f0d14db95131f68d3b220a50b6fc1[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 15:48:53 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit 332ea2ff9c107030821595102c587fbb7bd96572[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 15:46:48 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit 79693a2132ff8100eb47110cf4f1f16b9031bb64[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 15:04:59 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit 09e7ed1070ef93e3ab351220a5f904cdaf1df35d[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 15:04:24 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit 7f5a9a58f8a14cee74b3d12d66a010fa62267a31[m
+Author: M-IbrahimDEV <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 14:48:41 2025 +0500
+
+    Initial commit for MERN application
+
+[33mcommit 2d61e386f01a890e0b329c4702ec520328a42a67[m
+Author: Muhammad Ibrahim <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 19:52:45 2025 +0500
+
+    Delete README.md
+
+[33mcommit 485ea48c0a6cf6444bcd591d27887536a86f3477[m
+Author: Muhammad Ibrahim <m.ibrahim.intl@gmail.com>
+Date:   Sat Jan 18 19:40:55 2025 +0500
+
+    Initial commit
