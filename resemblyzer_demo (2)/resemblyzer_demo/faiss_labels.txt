@@ -1,0 +1,8 @@
+Recording.npy
+speaker1_1.npy
+speaker1_2.npy
+speaker2_1.npy
+speaker2_2.npy
+speaker3_1.npy
+harshita.npy
+harshita.npy
